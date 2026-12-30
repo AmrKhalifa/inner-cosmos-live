@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#040714" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Inner Cosmos: The Split Second — an interactive WebXR journey through nine orders of magnitude inside a single human heartbeat, inspired by Robert Sapolsky's work."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Inner Cosmos — The Split Second" />
+    <meta
+      property="og:description"
+      content="An interactive WebXR journey through nine orders of magnitude inside a single human heartbeat, inspired by Robert Sapolsky's work."
+    />
+    <meta property="og:image" content="./og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Inner Cosmos — The Split Second" />
+    <meta
+      name="twitter:description"
+      content="An interactive WebXR journey through nine orders of magnitude inside a single human heartbeat."
+    />
+    <meta name="twitter:image" content="./og-cover.jpg" />
+    <title>Inner Cosmos — The Split Second</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-CoEibFE5.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-vendor-CxC5kswf.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BOAH9UEQ.css">
+  </head>
+  <body>
+    <!-- Three.js WebGL / WebXR canvas mount -->
+    <div id="app" role="application" aria-label="Inner Cosmos interactive 3D world"></div>
+
+    <!-- Nocturnal bioluminescent loading veil shown while the opening sanctuary prepares -->
+    <div id="loading" role="status" aria-live="polite" aria-label="Loading Inner Cosmos">
+      <div class="ic-loading-ring-wrap" aria-hidden="true">
+        <svg class="ic-loading-ring" viewBox="0 0 96 96" width="96" height="96">
+          <circle class="ic-loading-ring-track" cx="48" cy="48" r="42" />
+          <circle id="loading-progress-arc" class="ic-loading-ring-arc" cx="48" cy="48" r="42" />
+        </svg>
+        <div class="ic-loading-emblem"></div>
+      </div>
+      <p class="ic-loading-title">Inner Cosmos</p>
+      <p class="ic-loading-status">Gathering the split second</p>
+      <p id="loading-pct" class="ic-loading-pct" aria-hidden="true">0%</p>
+    </div>
+
+    <!-- Opening title curtain -->
+    <div id="begin-overlay" role="dialog" aria-modal="true" aria-labelledby="ic-begin-title">
+      <div class="ic-curtain-glow" aria-hidden="true"></div>
+      <div class="ic-curtain-card">
+        <div class="ic-curtain-crest" aria-hidden="true"></div>
+        <p class="ic-eyebrow ic-curtain-stagger">An Interactive WebXR Journey</p>
+        <h1 id="ic-begin-title" class="ic-title ic-curtain-stagger">Inner Cosmos</h1>
+        <p class="ic-subtitle ic-curtain-stagger">The Split Second</p>
+        <p class="ic-prologue ic-curtain-stagger">
+          Footsteps hurry behind Maya at dusk. Before she turns around, an ancient orchestra of
+          electricity, chemistry, and breath unfolds inside her. Step into those 0.8 seconds—with
+          your own hands as the only yardstick.
+        </p>
+
+        <div class="ic-curtain-cta ic-curtain-stagger">
+          <button id="begin-btn" class="ic-begin-btn" type="button">Step Inside</button>
+          <p class="ic-curtain-hint">~18 min &middot; Headphones welcome</p>
+        </div>
+
+        <div class="ic-curtain-toggles ic-curtain-stagger" role="group" aria-label="Comfort and accessibility options">
+          <label class="ic-toggle" for="seated-toggle">
+            <input id="seated-toggle" type="checkbox" />
+            <span>Seated</span>
+          </label>
+          <label class="ic-toggle" for="captions-toggle">
+            <input id="captions-toggle" type="checkbox" checked />
+            <span>Captions</span>
+          </label>
+          <label class="ic-toggle" for="reduced-motion-toggle">
+            <input id="reduced-motion-toggle" type="checkbox" />
+            <span>Calm motion</span>
+          </label>
+        </div>
+
+        <div class="ic-curtain-links ic-curtain-stagger">
+          <a
+            id="open-browser-link"
+            class="ic-curtain-link"
+            href="https://amrkhalifa.github.io/inner-cosmos-live/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Open in Browser &#8599;</a>
+          <span class="ic-curtain-link-sep" aria-hidden="true">&middot;</span>
+          <button id="copy-link-btn" class="ic-curtain-link" type="button">Copy Link</button>
+        </div>
+
+        <p class="ic-credit-line ic-curtain-stagger">
+          Inspired by the work of Robert Sapolsky &middot; Independent educational artwork
+        </p>
+      </div>
+    </div>
+
+    <!-- WebXR entry buttons mounted by xrRig (#vr-btn, #mr-btn) -->
+    <div id="xr-buttons" aria-label="Virtual and Mixed Reality controls"></div>
+
+    <!-- Persistent HUD -->
+    <div id="hud">
+      <div id="scale-thread" aria-label="Current spatial scale"></div>
+      <div id="story-clock" aria-label="Story clock"></div>
+      <div id="subtitles" aria-live="polite" aria-atomic="true"></div>
+      <div id="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <!-- Desktop Time Sculptor panel -->
+    <aside id="time-sculptor" aria-label="Time Sculptor"></aside>
+
+    <!-- Chapter Atlas orrery dialog -->
+    <section id="atlas" role="dialog" aria-modal="true" aria-label="Chapter Atlas" hidden></section>
+
+    <!-- Field Guidebook drawer -->
+    <aside id="guidebook" role="dialog" aria-label="Explorer Guidebook" hidden></aside>
+
+    <!-- Free Explorer Lab panel -->
+    <aside id="lab-panel" role="dialog" aria-label="Free Explorer Lab" hidden></aside>
+
+    <!-- Controls & keyboard help overlay -->
+    <section id="help" role="dialog" aria-modal="true" aria-label="Controls and Help" hidden></section>
+
+  </body>
+</html>

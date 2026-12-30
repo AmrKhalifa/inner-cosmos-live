@@ -1,0 +1,2163 @@
+{
+  "version": 1,
+  "voice": "en-US-AndrewNeural",
+  "fallbackVoice": "en-GB-RyanNeural",
+  "generatedAt": "2026-12-29T20:14:47Z",
+  "status": "ok",
+  "totalCues": 239,
+  "okCount": 239,
+  "missingCount": 0,
+  "cues": {
+    "ch0_adrenal_left_whisper": {
+      "file": "ch0_adrenal_left_whisper.mp3",
+      "durationSec": 6.62,
+      "channel": "whisper",
+      "text": "An adrenal gland, perched like a golden crown above the kidney. Wait for the second one beside it.",
+      "sha1": "79b3049380000db442864f089387b6c1b3e53feb",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_adrenal_right_whisper": {
+      "file": "ch0_adrenal_right_whisper.mp3",
+      "durationSec": 7.87,
+      "channel": "whisper",
+      "text": "The right adrenal crown. Fast nerve sparks make its core flood adrenaline; slower hormones wake its outer bark.",
+      "sha1": "41e8bb91389d1764e8b35eb123582c51295b15eb",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_arrival_spine": {
+      "file": "ch0_arrival_spine.mp3",
+      "durationSec": 8.88,
+      "channel": "spine",
+      "text": "Dusk on a quiet street. Footsteps hurry closer behind you… and a hand reaches forward. Time pauses at the edge of a single breath.",
+      "sha1": "776cbfbe6e10834370753abe54b5c371a97e949d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_behind_spine": {
+      "file": "ch0_behind_spine.mp3",
+      "durationSec": 7.51,
+      "channel": "spine",
+      "text": "You are standing between her and what waits in the mist. No face yet… only a reaching shape, held mid-stride.",
+      "sha1": "555f412b2717616a2b75a42db8dda772c00e1930",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_brain_whisper": {
+      "file": "ch0_brain_whisper.mp3",
+      "durationSec": 7.75,
+      "channel": "whisper",
+      "text": "The brain. Still gathering pieces of a voice behind her, already sketching a story from fragments of sound.",
+      "sha1": "3df9830beda8f97252a82e367aed0841bd202177",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_disc_behind_whisper": {
+      "file": "ch0_disc_behind_whisper.mp3",
+      "durationSec": 6.5,
+      "channel": "whisper",
+      "text": "A voice called a muffled word from that mist. Keep that silhouette in mind… we will meet it again.",
+      "sha1": "c7e5de387592375a1eb69b2f586de0bed583995f",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_disc_crowns_whisper": {
+      "file": "ch0_disc_crowns_whisper.mp3",
+      "durationSec": 7.73,
+      "channel": "whisper",
+      "text": "Both golden crowns are awake. Fast nerves and slow blood-borne signals both meet right here above her kidneys.",
+      "sha1": "80c9976c7c560e738a6c0650558bb3b543e46b9c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_disc_vagus_whisper": {
+      "file": "ch0_disc_vagus_whisper.mp3",
+      "durationSec": 6.89,
+      "channel": "whisper",
+      "text": "You traced the wandering highway. Most of its whispers climb upward, letting the body counsel the mind.",
+      "sha1": "f1978899994073a0608c03f0da1b6410f667e2e8",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_explore_spine": {
+      "file": "ch0_explore_spine.mp3",
+      "durationSec": 8.5,
+      "channel": "spine",
+      "text": "Before a thought can form, her whole body is already listening. Walk around her. Brush the warmth glowing beneath the glass.",
+      "sha1": "93308e2f46da75aa035cde7b95f80206668dfc3a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_footprint_whisper": {
+      "file": "ch0_footprint_whisper.mp3",
+      "durationSec": 7.49,
+      "channel": "whisper",
+      "text": "Notice how fast that sound travelled from heel to pavement to inner ear… a single thread waking an ancient reflex.",
+      "sha1": "81c03723fd9185746f4a27515a904fb048fda435",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_gut_whisper": {
+      "file": "ch0_gut_whisper.mp3",
+      "durationSec": 8.38,
+      "channel": "whisper",
+      "text": "Her gut, quietly digesting lunch. In sudden danger, the body borrows blood from here and lends it to her legs.",
+      "sha1": "081bda93279c6c9b6797ee24e4bc8bad17be9d54",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_heart_whisper": {
+      "file": "ch0_heart_whisper.mp3",
+      "durationSec": 7.8,
+      "channel": "whisper",
+      "text": "Her heart, resting at sixty-eight beats a minute. One clear word from the brain could double that rhythm in seconds.",
+      "sha1": "095eed95797eb6975bb24b08e9aeaacd5bedfc66",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_idle_45": {
+      "file": "ch0_idle_45.mp3",
+      "durationSec": 6.67,
+      "channel": "whisper",
+      "text": "Try drifting around Maya, brushing near her glowing chest or the footprint on the pavement behind her.",
+      "sha1": "a746c9430bf035b2f6ff05bba13f293a7710d8e9",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_idle_90": {
+      "file": "ch0_idle_90.mp3",
+      "durationSec": 5.78,
+      "channel": "whisper",
+      "text": "Whenever you feel ready to enter, bring your hands to the honey-gold window at her left temple.",
+      "sha1": "662af18014b98f405d93abf7963fa3f9156c3ab5",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_insight_frozen_breath": {
+      "file": "ch0_insight_frozen_breath.mp3",
+      "durationSec": 9.05,
+      "channel": "insight",
+      "text": "Even inside a stopped second, living systems hum softly. You are looking at an orchestra paused between two notes, never a machine switched off.",
+      "sha1": "220a393ca41d856cd6cb167fb488dec926614cca",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_insight_startle_pulse": {
+      "file": "ch0_insight_startle_pulse.mp3",
+      "durationSec": 7.97,
+      "channel": "insight",
+      "text": "Notice that brief jump in her pulse. A body can start preparing for trouble long before the mind finishes asking what happened.",
+      "sha1": "e671507b7e329560d567da9710c601b90c664576",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_kidneys_whisper": {
+      "file": "ch0_kidneys_whisper.mp3",
+      "durationSec": 6.96,
+      "channel": "whisper",
+      "text": "The kidneys, keeping salt and water steady in her blood so every signal stays clear and balanced.",
+      "sha1": "46fee82c80d6cd7738dd354d4d56f5ed3f020948",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_liver_whisper": {
+      "file": "ch0_liver_whisper.mp3",
+      "durationSec": 8.04,
+      "channel": "whisper",
+      "text": "The liver, a quiet pantry storing ready sugar. If she has to run, it can pour fuel into her veins on command.",
+      "sha1": "0c3ae0d66f1d6cc3d78e182ef720b5ed2b4206d8",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_lungs_whisper": {
+      "file": "ch0_lungs_whisper.mp3",
+      "durationSec": 7.06,
+      "channel": "whisper",
+      "text": "The lungs rise and fall like a slow tide. Every calm exhale quietly nudges the heart to ease back.",
+      "sha1": "c50968a948ae5da8cf17181cfd0ae78380c07079",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_orange_spine": {
+      "file": "ch0_orange_spine.mp3",
+      "durationSec": 5.5,
+      "channel": "spine",
+      "text": "Even falling has stopped here. One small orange, waiting in the air for time to remember it.",
+      "sha1": "cb155af201466129f30e68b21b814d632a60b15e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_orange_whisper": {
+      "file": "ch0_orange_whisper.mp3",
+      "durationSec": 4.75,
+      "channel": "whisper",
+      "text": "Give it a gentle nudge. Gravity waits for this moment to finish, too.",
+      "sha1": "e0e14cc875d41179e97d563a45c90429a799b3d5",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_replay_spine": {
+      "file": "ch0_replay_spine.mp3",
+      "durationSec": 7.15,
+      "channel": "spine",
+      "text": "Hear those footsteps ripple back into motion. One uncertain sound… and her chest answers before she even turns.",
+      "sha1": "7da54f4b318b6ca826465843955e195f6f60a7d9",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_temple_whisper": {
+      "file": "ch0_temple_whisper.mp3",
+      "durationSec": 7.1,
+      "channel": "whisper",
+      "text": "This warm window opens into the cathedral of her mind. Part it with both hands, or press and hold.",
+      "sha1": "20a6fd136bf5c29021b2d881595f8fae5ae90299",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch0_vagus_whisper": {
+      "file": "ch0_vagus_whisper.mp3",
+      "durationSec": 7.18,
+      "channel": "whisper",
+      "text": "The vagus nerve. Its name means wandering… carrying news upward from heart and belly to her brain.",
+      "sha1": "c77d3163c68af87ed160d0136a583352d4a6902e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_amygdala_whisper": {
+      "file": "ch1_amygdala_whisper.mp3",
+      "durationSec": 7.87,
+      "channel": "whisper",
+      "text": "The amygdala. Not merely a fear switch, but a detector of anything sudden or deeply relevant to survival.",
+      "sha1": "81548129ef874c8e648a584164910966cd264a2a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_arrival_spine": {
+      "file": "ch1_arrival_spine.mp3",
+      "durationSec": 8.69,
+      "channel": "spine",
+      "text": "Welcome to the cathedral beneath her brow. Quiet ivory arches rise overhead… while below, a small warm almond keeps watch.",
+      "sha1": "7c17d6c5adc23d5923290989119b4da6fe05252b",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_auditory_whisper": {
+      "file": "ch1_auditory_whisper.mp3",
+      "durationSec": 7.97,
+      "channel": "whisper",
+      "text": "The auditory cortex. Here, raw scrapes of shoe on pavement sharpen into recognisable footsteps and speech.",
+      "sha1": "5345e3c86cf801a97f132850c3b7a0d46767356a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_axon_whisper": {
+      "file": "ch1_axon_whisper.mp3",
+      "durationSec": 8.47,
+      "channel": "whisper",
+      "text": "An action potential. Not electricity humming along copper, but tiny charged gates opening in a rolling wave along the membrane.",
+      "sha1": "f6d283611ee834572676340285f0034e2ae7721d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_bell_whisper": {
+      "file": "ch1_bell_whisper.mp3",
+      "durationSec": 7.58,
+      "channel": "whisper",
+      "text": "Ring this bell again whenever you like. Both signals begin here at the thalamus, then split across unequal terrain.",
+      "sha1": "82a2857f7c72b9a7c890d875e967338c9f30c8e6",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_disc_frozen_whisper": {
+      "file": "ch1_disc_frozen_whisper.mp3",
+      "durationSec": 8.06,
+      "channel": "whisper",
+      "text": "Sodium ions hang mid-rush beside the glowing sheath. You just circled a slice of thought suspended in real space.",
+      "sha1": "e514e196d100eeb2def326b4251b11a36a234d85",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_disc_memory_whisper": {
+      "file": "ch1_disc_memory_whisper.mp3",
+      "durationSec": 8.71,
+      "channel": "whisper",
+      "text": "Two figures laughing beneath an evening lantern. Her memory holds this warmth, waiting for the slow road to remember whose laugh it was.",
+      "sha1": "7fc2d9e7fcfd062101c401054321c5ed0ae190be",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_disc_race_whisper": {
+      "file": "ch1_disc_race_whisper.mp3",
+      "durationSec": 9.0,
+      "channel": "whisper",
+      "text": "The low road struck roughly fifteen milliseconds in; the high road followed much later. Better a hurried startle than a missed threat.",
+      "sha1": "1ad27598d717d91f51e1f4f3b64c46168f746b64",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_freeze_invite_spine": {
+      "file": "ch1_freeze_invite_spine.mp3",
+      "durationSec": 7.01,
+      "channel": "spine",
+      "text": "A single thought races across this forest like golden fire. Pause time on your wrist… and stop it in mid-air.",
+      "sha1": "a63a333bd3d640bc1e3bfcb0073bb713515da09a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_frozen_spine": {
+      "file": "ch1_frozen_spine.mp3",
+      "durationSec": 7.06,
+      "channel": "spine",
+      "text": "Walk right around the spark. You are standing beside a moving thought, quiet enough to hold between two breaths.",
+      "sha1": "a33628961822a5f996bf7d61686ebb4bab3b366d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_g2_anchor_whisper": {
+      "file": "ch1_g2_anchor_whisper.mp3",
+      "durationSec": 5.81,
+      "channel": "whisper",
+      "text": "This pulsing terracotta spark leads down into the living wiring of a single cluster.",
+      "sha1": "d0320370f607a1a448017c42e9ba93304473abfd",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_g3_anchor_whisper": {
+      "file": "ch1_g3_anchor_whisper.mp3",
+      "durationSec": 6.07,
+      "channel": "whisper",
+      "text": "The synaptic terminal. Hold this marble tip when you are ready to drop past the scale of a cell.",
+      "sha1": "156abce9d4d8d155a061ba2e89b92910664a17fe",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_hippo_whisper": {
+      "file": "ch1_hippo_whisper.mp3",
+      "durationSec": 7.03,
+      "channel": "whisper",
+      "text": "The hippocampus, curled like a small seahorse. Step closer to see what warm evening it remembers.",
+      "sha1": "56acab905122455fa959ba19cb3a624705c137ff",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_hypo_whisper": {
+      "file": "ch1_hypo_whisper.mp3",
+      "durationSec": 8.16,
+      "channel": "whisper",
+      "text": "The hypothalamus. Resting just below the hub, this tiny bridge turns urgent sparks into messages for the blood.",
+      "sha1": "e06cd1a72a0996affc801225a85ed7a05be5b872",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_idle_45": {
+      "file": "ch1_idle_45.mp3",
+      "durationSec": 7.85,
+      "channel": "whisper",
+      "text": "Ring the ivory bell at the center to watch both signals leave together… or wander right to peek inside the seahorse curl.",
+      "sha1": "7cf8fc824e60a1cd62fb9b562dc7eea6d95cf453",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_idle_90": {
+      "file": "ch1_idle_90.mp3",
+      "durationSec": 5.95,
+      "channel": "whisper",
+      "text": "Follow the brightest terracotta glow forward when you feel ready to fall deeper into the wiring.",
+      "sha1": "6d45b4c7a9780f600678317fa62e5c6ff6327f5c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_insight_amygdala_spike": {
+      "file": "ch1_insight_amygdala_spike.mp3",
+      "durationSec": 11.04,
+      "channel": "insight",
+      "text": "Hear the crisp crackle sharpen. A moderate jolt like this even helps the hippocampus etch a memory brighter… though too much, for too long, frays the very same threads.",
+      "sha1": "1ce674911b055a08cb368f63266a13efd718ab7c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_insight_freeze_time": {
+      "file": "ch1_insight_freeze_time.mp3",
+      "durationSec": 8.98,
+      "channel": "insight",
+      "text": "At zero speed, a millisecond becomes a hallway you can wander. Every spark you see is simply salt moving sideways across living skin.",
+      "sha1": "42440eb7dba7efbdd71fe2e0f20f9e93030c2d55",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_node_whisper": {
+      "file": "ch1_node_whisper.mp3",
+      "durationSec": 8.33,
+      "channel": "whisper",
+      "text": "A node of Ranvier. Between pale myelin wraps, the signal leaps from stepping stone to stepping stone to travel fast.",
+      "sha1": "42fe9f317c1fe07a812291455b6e3c77a1b61074",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_pfc_whisper": {
+      "file": "ch1_pfc_whisper.mp3",
+      "durationSec": 8.98,
+      "channel": "whisper",
+      "text": "The prefrontal cortex. Patient arches weighing context, memory, and nuance… slow enough to pause a hasty guess.",
+      "sha1": "e2c28f23ab6dba0c3dd4b624300ae822cc8d87bf",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_race_done_spine": {
+      "file": "ch1_race_done_spine.mp3",
+      "durationSec": 7.51,
+      "channel": "spine",
+      "text": "The short road votes before the tall road can even speak. Nature prefers a false alarm to a fatal hesitation.",
+      "sha1": "922e9eca21ed54067fc50cec0db331357f8f9e6b",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_race_prompt_spine": {
+      "file": "ch1_race_prompt_spine.mp3",
+      "durationSec": 8.09,
+      "channel": "spine",
+      "text": "Two threads leave the glowing bell at the exact same instant. Watch which light arrives first… and which one climbs slowly to ask who.",
+      "sha1": "48f6a496515b041435b2ddf879f088f94dc98fd1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch1_thalamus_whisper": {
+      "file": "ch1_thalamus_whisper.mp3",
+      "durationSec": 7.46,
+      "channel": "whisper",
+      "text": "The thalamus. A warm switchboard sorting footsteps, wind, and voices before passing them onward.",
+      "sha1": "b11033ebbc7d9665528ffef4774680de74c33221",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_arrival_spine": {
+      "file": "ch2_arrival_spine.mp3",
+      "durationSec": 8.04,
+      "channel": "spine",
+      "text": "Here, electricity stops at a cliff. To cross this quiet gap, a thought must change form… and become a physical shape.",
+      "sha1": "c1e5bc747ee53e1599acdd800e2364fd16ab5fbe",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_balance_spine": {
+      "file": "ch2_balance_spine.mp3",
+      "durationSec": 8.09,
+      "channel": "spine",
+      "text": "A spark with no brake becomes a wildfire. Across the floor, calm and urgency trade quiet votes in every moment.",
+      "sha1": "270f08b7b9ea0a568c187539b8f86ade03b30e21",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_disc_astrocyte_whisper": {
+      "file": "ch2_disc_astrocyte_whisper.mp3",
+      "durationSec": 8.59,
+      "channel": "whisper",
+      "text": "An astrocyte arm. A synapse is never just two cells talking, but a quiet trio tended by star-shaped caretakers.",
+      "sha1": "f8b6da24175b068220c7e80f6cb8dc8a1b39116a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_disc_brake_whisper": {
+      "file": "ch2_disc_brake_whisper.mp3",
+      "durationSec": 8.11,
+      "channel": "whisper",
+      "text": "You found the quiet brake. Every calm breath and measured pause relies on these tiny sage votes balancing the amber rush.",
+      "sha1": "8669190280e8711988b204d49c057f7085dcd690",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_disc_wrong_key_whisper": {
+      "file": "ch2_disc_wrong_key_whisper.mp3",
+      "durationSec": 9.65,
+      "channel": "whisper",
+      "text": "Specificity is felt, not memorized. Even before release, mismatched petals fold shyly inward while matching ones lean close.",
+      "sha1": "531c2ae4689e2b62e7f707e6a8d4d8142fa296b4",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_first_dock_spine": {
+      "file": "ch2_first_dock_spine.mp3",
+      "durationSec": 7.27,
+      "channel": "spine",
+      "text": "Feel how the petals open only for the shape they know. Every mood, every startle, begins as a lock and key.",
+      "sha1": "26ae08ad1b97ecabaa1831fd5e749e1389c2ff77",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_g4_anchor_whisper": {
+      "file": "ch2_g4_anchor_whisper.mp3",
+      "durationSec": 7.37,
+      "channel": "whisper",
+      "text": "This porous veil separates the brain from the stream. Slip through to follow the alarm down to the pituitary shore.",
+      "sha1": "4ee82711519ed91534690f1522721a62e954409d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_gaba_dock_whisper": {
+      "file": "ch2_gaba_dock_whisper.mp3",
+      "durationSec": 8.21,
+      "channel": "whisper",
+      "text": "GABA locks into GABA-A. A soothing sage wave washes across the floor, keeping a spark from turning into a storm.",
+      "sha1": "2ad98043777574db0485f1d050e69cd65b5eddd7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_gaba_grab_whisper": {
+      "file": "ch2_gaba_grab_whisper.mp3",
+      "durationSec": 7.58,
+      "channel": "whisper",
+      "text": "GABA. Soft botanical sage, drifting in from a neighbouring calm wire to offer a gentle counterbalance.",
+      "sha1": "e7d81395ec739c84fc6bd78715d288d556693745",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_gain_spine": {
+      "file": "ch2_gain_spine.mp3",
+      "durationSec": 6.74,
+      "channel": "spine",
+      "text": "From far away in the brainstem drifts a burnt-gold mist… not a new message, just a hand turning up the volume.",
+      "sha1": "89fcca139ac732f266289cbb73866213de750e77",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_glut_dock_whisper": {
+      "file": "ch2_glut_dock_whisper.mp3",
+      "durationSec": 9.6,
+      "channel": "whisper",
+      "text": "Glutamate meets its AMPA receptor. Petals unfurl, golden sparks pour downward, and the alarm takes one step closer to action.",
+      "sha1": "fe0372a8be696cc3a00968ee44b1313ddd74169e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_glut_grab_whisper": {
+      "file": "ch2_glut_grab_whisper.mp3",
+      "durationSec": 8.62,
+      "channel": "whisper",
+      "text": "Glutamate, the brain’s main accelerator, sculpted as a tiny faceted amber key. Bring it down toward a leaning lotus.",
+      "sha1": "e7a227f18acb57c83e6bf3beffba8999b60e2198",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_glut_inspect_whisper": {
+      "file": "ch2_glut_inspect_whisper.mp3",
+      "durationSec": 8.42,
+      "channel": "whisper",
+      "text": "Listen to its warm hum. Millions of copies of this same simple shape keep curiosity, learning, and urgency alive.",
+      "sha1": "9d8406cda034de000310136798a8eed543c628f5",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_idle_45": {
+      "file": "ch2_idle_45.mp3",
+      "durationSec": 7.44,
+      "channel": "whisper",
+      "text": "Pinch a trembling bubble overhead, or lift one of the amber or sage crystals drifting near the glowing lotus floor.",
+      "sha1": "f48a4328ba76b0d05a5e42ccf2bac28176d606ee",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_idle_90": {
+      "file": "ch2_idle_90.mp3",
+      "durationSec": 6.91,
+      "channel": "whisper",
+      "text": "Look behind you for a pale caretaker arm, or drift toward the honey-lit veil when you are ready to leave the canyon.",
+      "sha1": "558605eb5745bd68da2b8dae2e6d570dc2d710c4",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_insight_gain": {
+      "file": "ch2_insight_gain.mp3",
+      "durationSec": 8.59,
+      "channel": "insight",
+      "text": "Notice how close to the edge this gap already hums. When urgency rises, every amber whisper across the floor carries heavier weight.",
+      "sha1": "c74e7cb3b32790ac98d62368455484e4ce0acb56",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_insight_still_gap": {
+      "file": "ch2_insight_still_gap.mp3",
+      "durationSec": 9.55,
+      "channel": "insight",
+      "text": "Freeze this fluid and you can inspect the geometry of emotion itself. Tiny bends in carbon and nitrogen decide whether Maya jolts or exhales.",
+      "sha1": "c12c920b3826007c14de7e3611bbd4fd4bef64f7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_ne_dock_whisper": {
+      "file": "ch2_ne_dock_whisper.mp3",
+      "durationSec": 8.16,
+      "channel": "whisper",
+      "text": "Norepinephrine finds its beta receptor. It turns up the gain dial so the next amber spark burns half again as bright.",
+      "sha1": "9af8cb76baa77aeddb8d7f7649f2474fd329f453",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_ne_grab_whisper": {
+      "file": "ch2_ne_grab_whisper.mp3",
+      "durationSec": 8.52,
+      "channel": "whisper",
+      "text": "Norepinephrine. Drifting from deep in the brainstem as a mist, widening alertness across whole neighbourhoods of cells at once.",
+      "sha1": "266e5636f408c57f34dbde95cb27a67f8b8eff5e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_pump_eaat_whisper": {
+      "file": "ch2_pump_eaat_whisper.mp3",
+      "durationSec": 6.72,
+      "channel": "whisper",
+      "text": "The glutamate pump. It sweeps spent amber keys back inside so the canyon never stays flooded.",
+      "sha1": "65a25c1cf609a0080a0122387b2787eeb89c0cac",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_pump_gat_whisper": {
+      "file": "ch2_pump_gat_whisper.mp3",
+      "durationSec": 6.38,
+      "channel": "whisper",
+      "text": "The GABA pump. A separate doorway dedicated purely to gathering up spent sage keys.",
+      "sha1": "ae96300041e7623aa96a19e62ef84fb0dba4a230",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_reuptake_whisper": {
+      "file": "ch2_reuptake_whisper.mp3",
+      "durationSec": 7.7,
+      "channel": "whisper",
+      "text": "Notice how the molecule lets go and drifts to the wall funnels. Those reuptake pumps clear the air for the next moment.",
+      "sha1": "b627d56148b85c94bbfd9adec6e878f0dda4e247",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_vesicle_spine": {
+      "file": "ch2_vesicle_spine.mp3",
+      "durationSec": 8.14,
+      "channel": "spine",
+      "text": "Look overhead. Translucent bubbles tremble along the ceiling. Pinch one gently… and let the message rain down into the fluid.",
+      "sha1": "a62b0a3a85b9b56268bc12eedd61366a9679069c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_vesicle_whisper": {
+      "file": "ch2_vesicle_whisper.mp3",
+      "durationSec": 8.16,
+      "channel": "whisper",
+      "text": "A synaptic vesicle. When the electric wave arrived overhead, it kissed the ceiling open and spilled its amber crystals.",
+      "sha1": "dad142c4ac004672a7db413cf808acbbd9a84978",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch2_wrong_key_whisper": {
+      "file": "ch2_wrong_key_whisper.mp3",
+      "durationSec": 8.88,
+      "channel": "whisper",
+      "text": "Feel the wary petals tighten and push back. Chemistry refuses the wrong shape… try offering that sage crystal further right.",
+      "sha1": "9a2f06275f7195ef3e343618db4da700c76fcf5d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_acth_grab_whisper": {
+      "file": "ch3_acth_grab_whisper.mp3",
+      "durationSec": 8.14,
+      "channel": "whisper",
+      "text": "ACTH, thirty-nine beads gliding down the stream. Notice how unhurried it feels beside the crackle of a nerve.",
+      "sha1": "64b0f78ed7f2c94d809c8fee98459873c6c644d1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_adrenal_arrival": {
+      "file": "ch3_adrenal_arrival.mp3",
+      "durationSec": 9.79,
+      "channel": "spine",
+      "text": "A golden crown sits atop the kidney ahead… two factories under one roof. One answers a spark in a heartbeat. The other waits for the slow river.",
+      "sha1": "56406775d6a932ed59f66e80b4d59333472617d3",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_adrenaline_grab_whisper": {
+      "file": "ch3_adrenaline_grab_whisper.mp3",
+      "durationSec": 7.25,
+      "channel": "whisper",
+      "text": "Adrenaline, also called epinephrine. Built for the next ten seconds of running, not for the next ten hours.",
+      "sha1": "ba400372bc67ab8ab5f3b82ad91b31c318b28eb7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_arrival": {
+      "file": "ch3_arrival.mp3",
+      "durationSec": 10.92,
+      "channel": "spine",
+      "text": "The alarm ran down a nerve to the base of her brain… follow it out. Electricity is a whisper, passed cell to cell. Hormones are a broadcast, poured into the river.",
+      "sha1": "91f428eacbf5ca2787e168cbe5273badf837a202",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_both_clocks_spine": {
+      "file": "ch3_both_clocks_spine.mp3",
+      "durationSec": 8.88,
+      "channel": "spine",
+      "text": "You just heard two clocks start from one fear. The fast flood primes the next ten seconds. The slow tide will reshape the next hour.",
+      "sha1": "7577f322f6b9b3c45b077d74ab47f05010b325ec",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_cortisol_inspect_whisper": {
+      "file": "ch3_cortisol_inspect_whisper.mp3",
+      "durationSec": 9.12,
+      "channel": "whisper",
+      "text": "Cortisol, four fused rings spun from cholesterol, slow to rise and slow to leave. We will borrow time to meet its tide later.",
+      "sha1": "0e7941e4d4be68d363e8a4cd153781c9877eacca",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_crh_grab_whisper": {
+      "file": "ch3_crh_grab_whisper.mp3",
+      "durationSec": 7.87,
+      "channel": "whisper",
+      "text": "Forty-one honey beads strung on a fragile thread. This is CRH… the first courier from the brain’s alarm desk.",
+      "sha1": "c49b00cbbc712159e67b5b47ca68c21b19e506a7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_crhr1_dock_whisper": {
+      "file": "ch3_crhr1_dock_whisper.mp3",
+      "durationSec": 10.46,
+      "channel": "whisper",
+      "text": "CRH-R1 opens, and the pituitary answers with a flood of ACTH. A single drop at the shore becomes a river-wide broadcast.",
+      "sha1": "6d4153475bded567a2baf077e039b0eed911b306",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_crhr1_touch_whisper": {
+      "file": "ch3_crhr1_touch_whisper.mp3",
+      "durationSec": 7.18,
+      "channel": "whisper",
+      "text": "The pituitary doorbell. It listens for the hypothalamus and answers in a slower, wider voice.",
+      "sha1": "0727fe79d01eb4c15c58ff939cb165a791b57977",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_digestive_pocket_whisper": {
+      "file": "ch3_digestive_pocket_whisper.mp3",
+      "durationSec": 7.78,
+      "channel": "whisper",
+      "text": "Survival never stops to digest lunch. Toggle it back and feel how quickly the body trades comfort for speed.",
+      "sha1": "33b5a276f1085f6f3a520e2884cd67d5daf53a59",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_drift_buoy_whisper": {
+      "file": "ch3_drift_buoy_whisper.mp3",
+      "durationSec": 4.75,
+      "channel": "whisper",
+      "text": "Pause or resume the river anytime. Nothing here hurries past you.",
+      "sha1": "01295f20656a2c095ce9c67ffa6fde4fb2514937",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_drift_cue": {
+      "file": "ch3_drift_cue.mp3",
+      "durationSec": 8.71,
+      "channel": "spine",
+      "text": "The current takes you now. Breathe with the pulse beneath your feet, lean past the ruby lanterns, and watch Maya’s whole body answer at once.",
+      "sha1": "64b98ebfbac33fb19e1f64e74f7280b5cfde8d92",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_glycogen_touch_whisper": {
+      "file": "ch3_glycogen_touch_whisper.mp3",
+      "durationSec": 7.92,
+      "channel": "whisper",
+      "text": "Stored sunlight in crystalline branches. Pinch-shatter the lattice or touch it with adrenaline to flood the current with fuel.",
+      "sha1": "a53256596e14dac45cae25cfdcf578ea820de15d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_idle_45": {
+      "file": "ch3_idle_45.mp3",
+      "durationSec": 7.32,
+      "channel": "whisper",
+      "text": "Look closely at the honey ribbons. Reach out and offer a drifting bead-chain to the open petals along the shore.",
+      "sha1": "b187e448de702693ad1b5a934646c8a998b0b9c1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_idle_90": {
+      "file": "ch3_idle_90.mp3",
+      "durationSec": 7.51,
+      "channel": "whisper",
+      "text": "You can pause the drift with your floating buoy, or spin your wrist dial faster to watch the slow peach-ochre tide gather.",
+      "sha1": "6405fe7d2959790558494c81d5d909ab36953193",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_insight_cortisol_rising": {
+      "file": "ch3_insight_cortisol_rising.mp3",
+      "durationSec": 8.45,
+      "channel": "insight",
+      "text": "The slow tide finally climbs. Fast adrenaline lights the fuse; cortisol reshapes priorities long after the footsteps fade.",
+      "sha1": "3eae3ef779b2fb75c75883698f0cac1c4a0cece6",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_insight_digestion_paused": {
+      "file": "ch3_insight_digestion_paused.mp3",
+      "durationSec": 7.7,
+      "channel": "insight",
+      "text": "Blood turns away from digestion to power the legs. Helpful for a sprint… exhausting if the alarm forgets how to end.",
+      "sha1": "79d36d6b840221d32fdf054834e4e3eea817c23d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_insight_digestion_resumed": {
+      "file": "ch3_insight_digestion_resumed.mp3",
+      "durationSec": 7.9,
+      "channel": "insight",
+      "text": "The gut reopens as tension eases. Repair, digestion, and growth belong to the quiet hours between alarms.",
+      "sha1": "028b8429d21c8ccd7487b3154bda149a26265f36",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_insight_fast_forward": {
+      "file": "ch3_insight_fast_forward.mp3",
+      "durationSec": 8.83,
+      "channel": "insight",
+      "text": "Borrowed speed reveals the second clock. While electricity has already vanished, the river’s slow messenger is only beginning to crest.",
+      "sha1": "456d136b92c588697dd4ded88f3d96cbde1842cf",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_insight_glucose_surge": {
+      "file": "ch3_insight_glucose_surge.mp3",
+      "durationSec": 8.64,
+      "channel": "insight",
+      "text": "The liver pours stored sugar into the river so tired muscles never stall. Stress always spends tomorrow’s reserves to pay for today.",
+      "sha1": "30117cc555bcf9a4a9f6d921fc427621d7e2a771",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_liver_dock_whisper": {
+      "file": "ch3_liver_dock_whisper.mp3",
+      "durationSec": 9.43,
+      "channel": "whisper",
+      "text": "The liver’s beta-two lock opens, and branched glycogen shatters into glucose snow. Quick sugar, tumbling downstream to feed every muscle.",
+      "sha1": "b9d083f552fb8e7a1198ab0a8cf1364a579ca00a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_mc2r_dock_whisper": {
+      "file": "ch3_mc2r_dock_whisper.mp3",
+      "durationSec": 10.56,
+      "channel": "whisper",
+      "text": "MC2 receptor unlocks the outer adrenal cortex. Peach-ochre rings of cortisol begin to seep outward… minutes from now, they will become a tide.",
+      "sha1": "2ef4c8c7fcfd9ddccdd315003d205561bbbaa936",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_nachr_dock_whisper": {
+      "file": "ch3_nachr_dock_whisper.mp3",
+      "durationSec": 10.54,
+      "channel": "whisper",
+      "text": "Acetylcholine opens the adrenal medulla’s nicotinic lock, and adrenaline floods the river. Remember this exact meadow-gold key… you will meet it again.",
+      "sha1": "6d14a9576962200bb0c9e5b3a929505bb690cd3d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_nerve_touch_whisper": {
+      "file": "ch3_nerve_touch_whisper.mp3",
+      "durationSec": 9.5,
+      "channel": "whisper",
+      "text": "A live wire straight from her spine. One touch shakes a meadow-gold dumbbell free… acetylcholine, ready to trip the fast switch.",
+      "sha1": "e22d2b648eb7bb342bfdbde56b7c2d90f5acf1ff",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_pituitary_cue": {
+      "file": "ch3_pituitary_cue.mp3",
+      "durationSec": 8.86,
+      "channel": "spine",
+      "text": "Before you lies a pale shore of listening doors. Catch a drifting honey bead-chain and offer it to the open petals. Watch the current wake.",
+      "sha1": "61d1bff787a6a85e215cf9d8e0b0daec1ba31b7c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_rbc_disc_whisper": {
+      "file": "ch3_rbc_disc_whisper.mp3",
+      "durationSec": 8.66,
+      "channel": "whisper",
+      "text": "Here, one stage unit spans twelve and a half micrometres. Millions of these quiet lanterns ferry breath through every turn.",
+      "sha1": "a520f959c0161d814f3ce0d4686fb75fa7b970a1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_rbc_touch_whisper": {
+      "file": "ch3_rbc_touch_whisper.mp3",
+      "durationSec": 9.94,
+      "channel": "whisper",
+      "text": "A red blood cell, smaller than a speck of dust. Inside this ruby lantern float roughly two hundred seventy million oxygen-carrying molecules.",
+      "sha1": "49f2cf5941fccef8540602b6a4f523ed17e985d2",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_sphincter_touch_whisper": {
+      "file": "ch3_sphincter_touch_whisper.mp3",
+      "durationSec": 8.93,
+      "channel": "whisper",
+      "text": "A muscular gate guarding the gut. Under threat, flow narrows here and rushes toward her legs… quiet butterflies made visible.",
+      "sha1": "2007722cdd75619bf7d4c10b5491e2b4fe2a0458",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_sugar_snow_disc_whisper": {
+      "file": "ch3_sugar_snow_disc_whisper.mp3",
+      "durationSec": 7.37,
+      "channel": "whisper",
+      "text": "Glucose snow. Every glittering flake is a spare battery Maya’s legs may need before the dusk is over.",
+      "sha1": "47f1c01785674fe912cde7c84747439b5a9c8ec5",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch3_wrong_key_whisper": {
+      "file": "ch3_wrong_key_whisper.mp3",
+      "durationSec": 6.34,
+      "channel": "whisper",
+      "text": "The petals tighten against the wrong shape. Adrenaline belongs to a faster lock downstream.",
+      "sha1": "d988463af0a2528de64df778f328140383153ecc",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_accelerate_spine": {
+      "file": "ch4_accelerate_spine.mp3",
+      "durationSec": 6.5,
+      "channel": "spine",
+      "text": "Hear the tempo climb. One molecule you freed above her kidneys now drives every beat outward at once.",
+      "sha1": "1349337f86b53c23ca983024209c6bc240f3a445",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_ach_grab_whisper": {
+      "file": "ch4_ach_grab_whisper.mp3",
+      "durationSec": 7.18,
+      "channel": "whisper",
+      "text": "The two-faced key. Notice its shape never changes… only the door it knocks on decides fear or rest.",
+      "sha1": "88dece5b65a4c442f172e0ea678fefd5cef6316a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_arrival": {
+      "file": "ch4_arrival.mp3",
+      "durationSec": 6.5,
+      "channel": "spine",
+      "text": "Maya’s heart beats steady ahead. The wave you released has not reached it yet. Step onto the platform.",
+      "sha1": "68ba69fac93af999228e441022ba5e05273934c7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_av_node_touch_whisper": {
+      "file": "ch4_av_node_touch_whisper.mp3",
+      "durationSec": 8.9,
+      "channel": "whisper",
+      "text": "The atrioventricular pause gate. It holds the spark for a blink so the upper chambers finish filling before the lower ones squeeze.",
+      "sha1": "731a4e7ad797db2550f1e815e42888f141a8fe64",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_beta1_dock_whisper": {
+      "file": "ch4_beta1_dock_whisper.mp3",
+      "durationSec": 8.69,
+      "channel": "whisper",
+      "text": "Adrenaline meets the beta-one throttle on the heart wall. Ten seconds of survival urgency, turning a quiet walk into a drumbeat.",
+      "sha1": "7dd194b2c26bce8258671a11d638fb800e6d8370",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_brake_spine": {
+      "file": "ch4_brake_spine.mp3",
+      "durationSec": 5.95,
+      "channel": "spine",
+      "text": "Now wake the sage thread beside the top spark. Place its key into the quiet lock and listen.",
+      "sha1": "91bccfd45dc1636f8b28277924f5aff9803ef02a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_breath_mirror_whisper": {
+      "file": "ch4_breath_mirror_whisper.mp3",
+      "durationSec": 8.35,
+      "channel": "whisper",
+      "text": "Match Maya’s long exhale. Each time you breathe out slowly, the vagus leans in and the beat softens between ribs.",
+      "sha1": "e14a0eafda1fd83c4ddf1fab41dd35c855c3cc50",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_idle_45": {
+      "file": "ch4_idle_45.mp3",
+      "durationSec": 6.96,
+      "channel": "whisper",
+      "text": "Step through the coral doorway ahead, or reach for a drifting burnt-gold crystal beside the beating wall.",
+      "sha1": "a0f22a46c2e65555ccb61190a1f3bc15faa57a0d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_idle_90": {
+      "file": "ch4_idle_90.mp3",
+      "durationSec": 6.77,
+      "channel": "whisper",
+      "text": "Try touching the sage thread along the outer wall, then bring its key to the petals near the pulsing top spark.",
+      "sha1": "8df07dd1139637256029120ac418d98517520ab7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_inside_disc_whisper": {
+      "file": "ch4_inside_disc_whisper.mp3",
+      "durationSec": 8.5,
+      "channel": "whisper",
+      "text": "Every contraction ripples along honey ribbons from ceiling to floor, opening and closing translucent leaflets in strict rhythm.",
+      "sha1": "3ca4fd1b14249521706a5212cd93f2634a6070c4",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_inside_spine": {
+      "file": "ch4_inside_spine.mp3",
+      "durationSec": 7.8,
+      "channel": "spine",
+      "text": "You stand inside a living chamber, held steady as the walls breathe. Offer the burnt-gold crystal to the waiting petals.",
+      "sha1": "713ef52d3d1f1c9d3980d9b74fd1174e7bec443b",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_insight_autonomic_balance": {
+      "file": "ch4_insight_autonomic_balance.mp3",
+      "durationSec": 8.5,
+      "channel": "insight",
+      "text": "Two hands share the reins of this muscle. The body does not choose fear or peace forever… it tunes the balance moment by moment.",
+      "sha1": "1d8e17a5ac30aa449024815dcb83bd5ea76b09b6",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_insight_heart_calm": {
+      "file": "ch4_insight_heart_calm.mp3",
+      "durationSec": 9.26,
+      "channel": "insight",
+      "text": "The brake wins back the room. Notice how every long exhale deepens that gentle dip… heart and breath always speaking in one shared cadence.",
+      "sha1": "861f36b43ff03d6b4706fc6c5eb28d9f5b76b83d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_insight_heart_racing": {
+      "file": "ch4_insight_heart_racing.mp3",
+      "durationSec": 8.54,
+      "channel": "insight",
+      "text": "Over one hundred beats a minute, built for running from something real. Feel the power of the accelerator, and how loudly it fills the room.",
+      "sha1": "202811bc2321805e51a9b1b8dc350e6e4cea6864",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_m2_dock_whisper": {
+      "file": "ch4_m2_dock_whisper.mp3",
+      "durationSec": 9.89,
+      "channel": "whisper",
+      "text": "Acetylcholine clicks into the muscarinic M2 lock, and the pacemaker yields. Here, this lock turns the same key into a quiet brake.",
+      "sha1": "2fa7eecbe49829518f0ecc4d263b436f13a7b823",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_ne_beta1_dock_whisper": {
+      "file": "ch4_ne_beta1_dock_whisper.mp3",
+      "durationSec": 7.54,
+      "channel": "whisper",
+      "text": "Norepinephrine fits the beta-one lock as well, nudging the tempo upward from local nerve endings beside the muscle.",
+      "sha1": "9ac050d201e2f93c967eee29011d07bb951f2720",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_pacemaker_disc_whisper": {
+      "file": "ch4_pacemaker_disc_whisper.mp3",
+      "durationSec": 8.14,
+      "channel": "whisper",
+      "text": "Every heartbeat begins right here as a tiny honey spark. The brain does not start the beat… it only tunes its tempo.",
+      "sha1": "e3c4ed6e127abd47d0890c578374f3a9673137fa",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_portal_touch_whisper": {
+      "file": "ch4_portal_touch_whisper.mp3",
+      "durationSec": 6.98,
+      "channel": "whisper",
+      "text": "Cross the threshold. The platform stays grounded beneath you so the pulsing chamber never tips your balance.",
+      "sha1": "b2084ede449c27f08af92789b6d2b3583eb41d28",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_sa_node_touch_whisper": {
+      "file": "ch4_sa_node_touch_whisper.mp3",
+      "durationSec": 9.12,
+      "channel": "whisper",
+      "text": "The sinoatrial node, a cluster of self-sparking cells. Even disconnected from the brain, it would keep writing its own beat.",
+      "sha1": "98ee1eebe0397f82cc26c8052249cfaf88e96c74",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_same_key_spine": {
+      "file": "ch4_same_key_spine.mp3",
+      "durationSec": 6.7,
+      "channel": "spine",
+      "text": "One meadow-gold key… opposite songs. At the golden crown it cried run; here it lets her breathe.",
+      "sha1": "ccfff9f6508da6c5cbfc3d54b0b03dd779823441",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_sympathetic_touch_whisper": {
+      "file": "ch4_sympathetic_touch_whisper.mp3",
+      "durationSec": 8.14,
+      "channel": "whisper",
+      "text": "The sympathetic wire, draped like burnt-gold thread along the ventricle. When danger calls, it leans on the gas pedal.",
+      "sha1": "bdb5d8a0ceb86e652904bb180a878f743967dc2a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_vagus_touch_whisper": {
+      "file": "ch4_vagus_touch_whisper.mp3",
+      "durationSec": 8.69,
+      "channel": "whisper",
+      "text": "The vagus nerve, a botanical sage brake running from brainstem to chest. Touch it to free the meadow-gold key you met at the golden crown.",
+      "sha1": "1301fffe86122a436603826504bd4bf44d7d4a7f",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_valve_mitral_whisper": {
+      "file": "ch4_valve_mitral_whisper.mp3",
+      "durationSec": 9.41,
+      "channel": "whisper",
+      "text": "The mitral valve guards the doorway from left atrium to left ventricle, opening cleanly before the main squeeze sends blood through the aortic valve.",
+      "sha1": "2fdf547d7f6904f20528c86b5e68f8b6fca379f5",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_valve_tricuspid_whisper": {
+      "file": "ch4_valve_tricuspid_whisper.mp3",
+      "durationSec": 8.35,
+      "channel": "whisper",
+      "text": "The tricuspid leaflet folds inward on every fill and seals cleanly on every squeeze, keeping the river strictly one-way.",
+      "sha1": "099aee5eae38f633c06207b2b80151b2dbc2aad9",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_wrong_key_beta1_whisper": {
+      "file": "ch4_wrong_key_beta1_whisper.mp3",
+      "durationSec": 7.06,
+      "channel": "whisper",
+      "text": "Refused gently. This quiet key belongs beside the pacemaker, where the vagus nerve meets the muscle.",
+      "sha1": "10bbe00da64b5c2d2c2427359d2735acec737626",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch4_wrong_key_m2_whisper": {
+      "file": "ch4_wrong_key_m2_whisper.mp3",
+      "durationSec": 6.43,
+      "channel": "whisper",
+      "text": "These petals tighten against adrenaline. The heart keeps its throttle and its brake in separate locks.",
+      "sha1": "aed0575132021ca23015c201653bed7a34cf510f",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_amygdala_whisper": {
+      "file": "ch5_amygdala_whisper.mp3",
+      "durationSec": 7.27,
+      "channel": "whisper",
+      "text": "The amygdala thicket. Chronic stress thickens these branches, teaching salience alarms to fire faster.",
+      "sha1": "ddb901d0fca3942949b714db7df1a7be31f8676a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_arrival_spine": {
+      "file": "ch5_arrival_spine.mp3",
+      "durationSec": 5.76,
+      "channel": "spine",
+      "text": "Suppose she never turns around. Let us borrow some time… one hour past the footstep.",
+      "sha1": "d2c463cf685f82d7a657155a124f7c09fb0f7a36",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_chronic_regime_insight": {
+      "file": "ch5_chronic_regime_insight.mp3",
+      "durationSec": 7.51,
+      "channel": "insight",
+      "text": "Heavy beats now roll through the dark floor. Wear and tear accumulates quietly when an emergency system never stands down.",
+      "sha1": "16a272cffffd16ba5d27194d11e5acb3580e22b0",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_cortisol_grab_whisper": {
+      "file": "ch5_cortisol_grab_whisper.mp3",
+      "durationSec": 7.37,
+      "channel": "whisper",
+      "text": "Cortisol. A fat-soluble steroid, shaped from four rings so it can drift straight through a cell wall.",
+      "sha1": "a29821b82a64f68fcfff27f093c12d4e61a1fa92",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_disc_feedback_loop": {
+      "file": "ch5_disc_feedback_loop.mp3",
+      "durationSec": 6.05,
+      "channel": "whisper",
+      "text": "Negative feedback. When danger passes, cortisol itself can turn the alarm off.",
+      "sha1": "932d81d958de25774210cfca82c78adec5cc38e3",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_disc_four_lanterns": {
+      "file": "ch5_disc_four_lanterns.mp3",
+      "durationSec": 5.33,
+      "channel": "whisper",
+      "text": "All four lanterns burning. Same storm outside, far gentler tide within.",
+      "sha1": "bd2ff2d503592430d987438b04dbfa78e02594aa",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_disc_recovery_seed": {
+      "file": "ch5_disc_recovery_seed.mp3",
+      "durationSec": 6.12,
+      "channel": "whisper",
+      "text": "Partly, unevenly, slowly. The same living branches that pruned can grow again.",
+      "sha1": "bcd85fa0f77eeb2a4bb0b9d7e7014200608eb735",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_disc_thought_alone": {
+      "file": "ch5_disc_thought_alone.mp3",
+      "durationSec": 4.56,
+      "channel": "whisper",
+      "text": "The body cannot tell a memory of danger from the footsteps behind you.",
+      "sha1": "a9500dfb60bda800b3bac9993ebb7567717d7984",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_disc_worn_brake": {
+      "file": "ch5_disc_worn_brake.mp3",
+      "durationSec": 6.36,
+      "channel": "whisper",
+      "text": "Receptor resistance. Too much signal for too long makes the listener turn down its ears.",
+      "sha1": "dd128030583e1b2365f235edeb215e1f8c6372fe",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_disc_zebra": {
+      "file": "ch5_disc_zebra.mp3",
+      "durationSec": 5.88,
+      "channel": "whisper",
+      "text": "Short crises saved the herd. Our minds invented a chase that stays past dusk.",
+      "sha1": "10589c6cfb672fe04e8bcacbd32739ba0f1f0604",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_feedback_spine": {
+      "file": "ch5_feedback_spine.mp3",
+      "durationSec": 7.34,
+      "channel": "spine",
+      "text": "The slow tide you met earlier now fills the air. Catch one peach ring… and slip it through the cell veil under the arch.",
+      "sha1": "254fb08a0239dbbba467d0895de6b07d64fb668f",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_gr_blunted_whisper": {
+      "file": "ch5_gr_blunted_whisper.mp3",
+      "durationSec": 7.34,
+      "channel": "whisper",
+      "text": "Barely a whisper back. After a year in the flood, the receptors grow resistant… and the brake is worn.",
+      "sha1": "53f797c1eba8b5964db9ad65990ba745aeeda4d2",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_gr_match_whisper": {
+      "file": "ch5_gr_match_whisper.mp3",
+      "durationSec": 9.05,
+      "channel": "whisper",
+      "text": "The glucocorticoid receptor lives inside the cell. One golden signal runs back to the hypothalamus… telling the alarm to quiet.",
+      "sha1": "360aa20783489263352f28234cb68b6a148e49dc",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_hippocampus_whisper": {
+      "file": "ch5_hippocampus_whisper.mp3",
+      "durationSec": 6.55,
+      "channel": "whisper",
+      "text": "The hippocampal arch. Memory and the off-switch share this bridge, and both fray under lasting flood.",
+      "sha1": "5337544222628d5e676cfe62087b2a1517e3b657",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_horizon_1d_insight": {
+      "file": "ch5_horizon_1d_insight.mp3",
+      "durationSec": 9.22,
+      "channel": "insight",
+      "text": "One day of steady alarm. Balance now costs extra work — stability maintained through constant change, what biologists call allostasis.",
+      "sha1": "01ac0116b5c3a60d47a385b2612b3784f059392e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_horizon_1m_insight": {
+      "file": "ch5_horizon_1m_insight.mp3",
+      "durationSec": 9.36,
+      "channel": "insight",
+      "text": "One month of unrelenting cortisol. The prefrontal arches thin out while the amygdala branches grow louder, faster, and easier to trigger.",
+      "sha1": "0bcef623854b8157dfb91643b0fbdd8953b26a8d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_horizon_1w_insight": {
+      "file": "ch5_horizon_1w_insight.mp3",
+      "durationSec": 8.9,
+      "channel": "insight",
+      "text": "One week without rest. The canopy overhead begins dropping tiny receiving spines, while the vigilant thicket below quietly deepens.",
+      "sha1": "c51397c20ac1debbf357628fd5c7448957744864",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_horizon_1y_insight": {
+      "file": "ch5_horizon_1y_insight.mp3",
+      "durationSec": 8.93,
+      "channel": "insight",
+      "text": "One full year of allostatic load. Weathering patina coats the sanctuary, and the hippocampus itself begins fraying under the tide.",
+      "sha1": "b797207e1ed00463765db995d667b897f881fc42",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_horizon_spine": {
+      "file": "ch5_horizon_spine.mp3",
+      "durationSec": 6.82,
+      "channel": "spine",
+      "text": "Now ask what happens if the alarm never shuts off. Turn the honey wheel ahead… from one day toward a year.",
+      "sha1": "e4f944303ec188c2ec393554886f9cc045dce836",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_idle_45": {
+      "file": "ch5_idle_45.mp3",
+      "durationSec": 6.05,
+      "channel": "whisper",
+      "text": "The honey wheel waits at waist height. Turn it forward, or reach behind you to explore.",
+      "sha1": "72cd6ec94617e6a09ab394e28feec713131480b8",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_idle_90": {
+      "file": "ch5_idle_90.mp3",
+      "durationSec": 6.14,
+      "channel": "whisper",
+      "text": "Try the four lanterns beside the basin… or hold the glowing knot above the wheel to return.",
+      "sha1": "bdc0e1f90fb58eb38dacfcf25dd86a6fe7b3f9c8",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_lantern_control_whisper": {
+      "file": "ch5_lantern_control_whisper.mp3",
+      "durationSec": 5.57,
+      "channel": "whisper",
+      "text": "Control. Even a small real choice changes how fiercely the body answers.",
+      "sha1": "a455bb270323fd6064ee2a610f257f5c5eb9671e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_lantern_outlet_whisper": {
+      "file": "ch5_lantern_outlet_whisper.mp3",
+      "durationSec": 5.38,
+      "channel": "whisper",
+      "text": "An outlet. Somewhere safe for trapped energy to move… and the tide drops.",
+      "sha1": "c8eebd0eacdc6ba28c12a4a4281ba12b895c011d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_lantern_predictability_whisper": {
+      "file": "ch5_lantern_predictability_whisper.mp3",
+      "durationSec": 6.41,
+      "channel": "whisper",
+      "text": "Predictability. Knowing when a storm starts and ends lets the body stop bracing every moment.",
+      "sha1": "52440acc7d32e9be78c2a640dc4066d525bcc7ed",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_lantern_support_whisper": {
+      "file": "ch5_lantern_support_whisper.mp3",
+      "durationSec": 5.71,
+      "channel": "whisper",
+      "text": "Social support. A trusted voice sharing the weight makes the same wave smaller.",
+      "sha1": "9176ad57db9afde067e097d9353e03d24b649b67",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_lanterns_spine": {
+      "file": "ch5_lanterns_spine.mp3",
+      "durationSec": 6.58,
+      "channel": "spine",
+      "text": "Beside the tide basin stand four unlit arches. Kindle them… and watch the same wave shrink.",
+      "sha1": "ec54e17cbb278f8ead9d5cd975448bdc77aa4c4c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_pfc_whisper": {
+      "file": "ch5_pfc_whisper.mp3",
+      "durationSec": 6.12,
+      "channel": "whisper",
+      "text": "The prefrontal canopy. Long perspective and steady brakes live on those tiny spines.",
+      "sha1": "2ff829020cbe40b12242a55d63cd258abe629d7a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_recovered_insight": {
+      "file": "ch5_recovered_insight.mp3",
+      "durationSec": 7.15,
+      "channel": "insight",
+      "text": "Look above you. Prefrontal spines sprout again in weeks, though the older thicket remembers the storm much longer.",
+      "sha1": "e3593a2be9322dbfd8320611d2f5c3f90d9685fe",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_recovery_seed_whisper": {
+      "file": "ch5_recovery_seed_whisper.mp3",
+      "durationSec": 6.14,
+      "channel": "whisper",
+      "text": "A planted ending. Turn the wheel ahead now and watch the unequal mercy of regrowth.",
+      "sha1": "b8e43f38083decc37a7057c54ee4d6bc97266cd0",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_recovery_spine": {
+      "file": "ch5_recovery_spine.mp3",
+      "durationSec": 8.95,
+      "channel": "spine",
+      "text": "When the stressor finally ends, healing does not arrive all at once. Watch which forest regrows in weeks… and which thicket lingers for months.",
+      "sha1": "d84a8fd14fd257bce940bc8880ec2a078a2dfd58",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_rewind_knot_whisper": {
+      "file": "ch5_rewind_knot_whisper.mp3",
+      "durationSec": 5.02,
+      "channel": "whisper",
+      "text": "Hold this golden knot… or spin the wheel back to give every borrowed hour away.",
+      "sha1": "f42277cddbb625d780cc5d5fdf4caa23a66d8007",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_tide_basin_whisper": {
+      "file": "ch5_tide_basin_whisper.mp3",
+      "durationSec": 5.64,
+      "channel": "whisper",
+      "text": "Same stressor striking every breath. Only the meaning above the water has changed.",
+      "sha1": "e4e63c0c076922ba2e1d10a6849122e76169c017",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_wheel_whisper": {
+      "file": "ch5_wheel_whisper.mp3",
+      "durationSec": 6.62,
+      "channel": "whisper",
+      "text": "The Horizon Wheel. Turn forward to borrow a year of time, or wind backward toward the street.",
+      "sha1": "5e10fc8888d355fb2772769a8638392748a13cc4",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_worn_brake_spine": {
+      "file": "ch5_worn_brake_spine.mp3",
+      "durationSec": 9.74,
+      "channel": "spine",
+      "text": "Not a moral failure. Architecture, reshaped by chemistry. Notice the dust settling over every branch… and try the brake inside the arch again.",
+      "sha1": "305c58d010a8df7f66b39c69256904ba380b54b6",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_worry_whisper": {
+      "file": "ch5_worry_whisper.mp3",
+      "durationSec": 6.98,
+      "channel": "whisper",
+      "text": "No lion anywhere. Yet a single imagined future lights the same ancient axis from top to bottom.",
+      "sha1": "6e78e4bb4f14f0b0e0868622310dadcc64170e9b",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch5_zebra_whisper": {
+      "file": "ch5_zebra_whisper.mp3",
+      "durationSec": 8.59,
+      "channel": "whisper",
+      "text": "The lion fades behind the grass. Minutes later, the zebra stands grazing in peace… its alarm already folded away.",
+      "sha1": "76cea58d3545110970978314497b09a8c12c44df",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_arrival_spine": {
+      "file": "ch6_arrival_spine.mp3",
+      "durationSec": 5.52,
+      "channel": "spine",
+      "text": "Eight tenths of a second. The borrowed year folds away… and Maya begins to turn.",
+      "sha1": "257cf2867d093f27e7aed46ed913932e42f28b66",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_atlas_orrery_whisper": {
+      "file": "ch6_atlas_orrery_whisper.mp3",
+      "durationSec": 6.98,
+      "channel": "whisper",
+      "text": "Seven lanterns across nine orders of magnitude. Return to any scale whenever curiosity calls.",
+      "sha1": "066c003f77a49d569d59f4b7478d5e24653dbb41",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_calm_wave_insight": {
+      "file": "ch6_calm_wave_insight.mp3",
+      "durationSec": 7.87,
+      "channel": "insight",
+      "text": "In a moment of safety, the same body knows how to stand down. Appraisal opened the door; oxytocin carried the calm.",
+      "sha1": "8c61c0baa155ef959d2f2a74eb39d2002ffe05aa",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_cortisol_oxtr_mismatch_whisper": {
+      "file": "ch6_cortisol_oxtr_mismatch_whisper.mp3",
+      "durationSec": 5.86,
+      "channel": "whisper",
+      "text": "The petals tighten against that stray cortisol ring. Wrong lock for a moment of welcome.",
+      "sha1": "c2859fb1eb6aa65343350989a1ed36a5140cba01",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_disc_calm_wave": {
+      "file": "ch6_disc_calm_wave.mp3",
+      "durationSec": 6.96,
+      "channel": "whisper",
+      "text": "Calm earned by recognition first, chemistry second. Notice how the light lingers softly around you.",
+      "sha1": "b126ef18b53f71759ad789ce285b33de7f997fff",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_disc_familiar_face": {
+      "file": "ch6_disc_familiar_face.mp3",
+      "durationSec": 6.14,
+      "channel": "whisper",
+      "text": "The old memory answers. That muffled silhouette already held a warm place inside her.",
+      "sha1": "eb08620f7c709967c7665f4098678acfb492ac95",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_disc_name_revealed": {
+      "file": "ch6_disc_name_revealed.mp3",
+      "durationSec": 5.33,
+      "channel": "whisper",
+      "text": "Maya. The muffled call from dusk finally clears into a friend’s voice.",
+      "sha1": "4b9c5648be0dc2cbce8bd586c929b8a91d63749a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_disc_shared_breath": {
+      "file": "ch6_disc_shared_breath.mp3",
+      "durationSec": 3.26,
+      "channel": "whisper",
+      "text": "Two quiet rhythms settling side by side.",
+      "sha1": "edbafffa621a4b3126e7b9db6c0e47b839b14170",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_heart_calm_insight": {
+      "file": "ch6_heart_calm_insight.mp3",
+      "durationSec": 6.58,
+      "channel": "insight",
+      "text": "Her pulse settles back into calm. Fresh bridges glimmer across the canopy as the body exhales.",
+      "sha1": "791b0a19415cf9d914006db9971ff4f713815cb0",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_home_spine": {
+      "file": "ch6_home_spine.mp3",
+      "durationSec": 6.55,
+      "channel": "spine",
+      "text": "All of this — cathedrals, rivers, locks and keys — unfolded inside one split second.",
+      "sha1": "b56197592e065868013e1b2541e621ba5158e0cd",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_hypothalamus_oxytocin_whisper": {
+      "file": "ch6_hypothalamus_oxytocin_whisper.mp3",
+      "durationSec": 8.42,
+      "channel": "whisper",
+      "text": "Right here in the hypothalamus, oxytocin is built inside living neurons… budding outward only when the context turns warm.",
+      "sha1": "be0e438385fd5b81f45c855ec5c04c953a89e1f0",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_idle_45": {
+      "file": "ch6_idle_45.mp3",
+      "durationSec": 5.78,
+      "channel": "whisper",
+      "text": "Touch the glowing lens ahead, or bring a sage-and-gold blossom to the large lotus.",
+      "sha1": "3b764a0f9e8d6bfca7d8cfa49a881b7fd14c357d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_idle_90": {
+      "file": "ch6_idle_90.mp3",
+      "durationSec": 5.81,
+      "channel": "whisper",
+      "text": "Look for the rising seed of light… and once outside, turn around to meet who called.",
+      "sha1": "a490fac53acf2244fb28b38b1cfd5877b7fe5c1a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_jonah_whisper": {
+      "file": "ch6_jonah_whisper.mp3",
+      "durationSec": 6.94,
+      "channel": "whisper",
+      "text": "Jonah. The frozen shadow behind you at dusk, carrying nothing heavier than a smile and her name.",
+      "sha1": "aceddb01fbf1efcbfefcfa4ee9a8cd4f746dee5d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_lab_portal_whisper": {
+      "file": "ch6_lab_portal_whisper.mp3",
+      "durationSec": 5.71,
+      "channel": "whisper",
+      "text": "The Explorer Lab is open. Step back anywhere with any molecule to ask what if.",
+      "sha1": "d1447bd69aff253d546f70d5f3368ad4ede11afc",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_maya_turn_whisper": {
+      "file": "ch6_maya_turn_whisper.mp3",
+      "durationSec": 6.55,
+      "channel": "whisper",
+      "text": "She exhales into the evening. What felt like a crisis became only a friend hurrying to catch up.",
+      "sha1": "960519b5fa3aaffe0e40731e6d80dcae7929c8b6",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_oxytocin_dock_whisper": {
+      "file": "ch6_oxytocin_dock_whisper.mp3",
+      "durationSec": 6.48,
+      "channel": "whisper",
+      "text": "The safety lotus unfurls. The storm in her amygdala softens, and her heart settles home.",
+      "sha1": "88de99a187c06c46973f316f08b6d9fb2d9d93e8",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_oxytocin_grab_whisper": {
+      "file": "ch6_oxytocin_grab_whisper.mp3",
+      "durationSec": 9.24,
+      "channel": "whisper",
+      "text": "Oxytocin. A nine-part ring and tail that amplifies social salience — warmth among friends, wariness among strangers.",
+      "sha1": "8d33f61e939ae206aee61f47b41d70274f9380da",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_oxytocin_spine": {
+      "file": "ch6_oxytocin_spine.mp3",
+      "durationSec": 5.3,
+      "channel": "spine",
+      "text": "A sage-and-gold blossom rises from below. Offer it to the grand lotus ahead.",
+      "sha1": "5ab2bc7d019b5d813d62417e54957229755ea7a9",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_recognition_spine": {
+      "file": "ch6_recognition_spine.mp3",
+      "durationSec": 7.3,
+      "channel": "spine",
+      "text": "Safety arrives as meaning before chemistry. Touch the window ahead… and watch memory recognize the face.",
+      "sha1": "0e38c412f8cc2bbb9744985271501803fa9d7655",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_return_seed_whisper": {
+      "file": "ch6_return_seed_whisper.mp3",
+      "durationSec": 4.92,
+      "channel": "whisper",
+      "text": "Hold this seed rising out of the lotus to expand back onto the dusk street.",
+      "sha1": "4df9f10bc40a2bc8bf22b460472f7e78b4ef3743",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_shared_breath_whisper": {
+      "file": "ch6_shared_breath_whisper.mp3",
+      "durationSec": 7.37,
+      "channel": "whisper",
+      "text": "Slow exhale. Each breath out nudges the heart a little slower… shared quiet between two bodies.",
+      "sha1": "0dd7f212f8df82641718c37587b50c4f04287b8a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_thalamic_window_whisper": {
+      "file": "ch6_thalamic_window_whisper.mp3",
+      "durationSec": 8.28,
+      "channel": "whisper",
+      "text": "Reappraisal. That old lantern memory in her hippocampus lights the golden thread… turning a shadow back into a friend.",
+      "sha1": "053126a8bc76df6c82529ce2549b113ac2e3fa62",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_turn_spine": {
+      "file": "ch6_turn_spine.mp3",
+      "durationSec": 5.06,
+      "channel": "spine",
+      "text": "Hear the orange land and roll. Turn around now… see who called her name.",
+      "sha1": "5a9779c794f99727295b7aafd5b2946d1fb04ed8",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_vagal_wave_spine": {
+      "file": "ch6_vagal_wave_spine.mp3",
+      "durationSec": 6.12,
+      "channel": "spine",
+      "text": "From deep below, a sage-gold wave climbs upward. The body tells the brain it is safe.",
+      "sha1": "e8ca6851e6eb8351d522198b216315a88e794891",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_vagus_wave_whisper": {
+      "file": "ch6_vagus_wave_whisper.mp3",
+      "durationSec": 8.21,
+      "channel": "whisper",
+      "text": "Most vagus traffic travels upward from body to brain. This rising sage wave is how the chest tells the mind it is safe.",
+      "sha1": "789f074524627f629a5f9d68bd7a516b0537ed07",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "ch6_vigilance_insight": {
+      "file": "ch6_vigilance_insight.mp3",
+      "durationSec": 8.71,
+      "channel": "insight",
+      "text": "With a stranger, the same molecule sharpens watchfulness instead of calm. Oxytocin amplifies who matters, not blind comfort.",
+      "sha1": "aaa03a85fb3109bb905f63cba1aa9ce98f350251",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate1_end": {
+      "file": "gate1_end.mp3",
+      "durationSec": 2.28,
+      "channel": "spine",
+      "text": "Time resumes inside her mind.",
+      "sha1": "67413a65a6e5f0d2827d4a3434a48dae3383071e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate1_mid": {
+      "file": "gate1_mid.mp3",
+      "durationSec": 3.98,
+      "channel": "spine",
+      "text": "Through skin, through bone, toward the speed of electricity.",
+      "sha1": "44e5bdf83a361e83730df3b99fde02606d6b0c1d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate1_start": {
+      "file": "gate1_start.mp3",
+      "durationSec": 3.65,
+      "channel": "spine",
+      "text": "Part the light beside her temple… and fall gently inward.",
+      "sha1": "16e80d3321c91ca5f040e80d89aa16e8efc2e8d2",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate2_end": {
+      "file": "gate2_end.mp3",
+      "durationSec": 2.33,
+      "channel": "spine",
+      "text": "A forest of single wires.",
+      "sha1": "c8440baaf91abf08004414b61706e2b32185bc21",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate2_mid": {
+      "file": "gate2_mid.mp3",
+      "durationSec": 3.79,
+      "channel": "spine",
+      "text": "From a whole room of thoughts, down to one living branch.",
+      "sha1": "ecb8514b88b82fb97c11d72d2034f9c374380ed4",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate2_start": {
+      "file": "gate2_start.mp3",
+      "durationSec": 3.62,
+      "channel": "spine",
+      "text": "Reach into the warm almond spark… and sink deeper.",
+      "sha1": "4f4b7d9f7bb6860f67a13d9462ad4b79da0eebfc",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate3_end": {
+      "file": "gate3_end.mp3",
+      "durationSec": 2.35,
+      "channel": "spine",
+      "text": "Into a twenty-nanometre canyon.",
+      "sha1": "a33b9daa0d92e71338ce08b6ca5f026fc43f6109",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate3_mid": {
+      "file": "gate3_mid.mp3",
+      "durationSec": 3.22,
+      "channel": "spine",
+      "text": "Past the membrane, past the scale of a cell.",
+      "sha1": "f6c929b1d8f66b2c9e9e5d527302b0bc9564d32d",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate3_start": {
+      "file": "gate3_start.mp3",
+      "durationSec": 3.65,
+      "channel": "spine",
+      "text": "Hold that tiny marble tip… and fall much deeper.",
+      "sha1": "eacb3ef381e2f3049a38fbdc35d3278f45a678ae",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate4_end": {
+      "file": "gate4_end.mp3",
+      "durationSec": 1.87,
+      "channel": "spine",
+      "text": "Where a river begins.",
+      "sha1": "dcc638bad38d7878d56a79d8540d350893deb542",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate4_mid": {
+      "file": "gate4_mid.mp3",
+      "durationSec": 3.79,
+      "channel": "spine",
+      "text": "It runs down a fibre to the body’s first courier station.",
+      "sha1": "b88a1d86882084e505d2aeefef7fe8c4034ca99e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate4_start": {
+      "file": "gate4_start.mp3",
+      "durationSec": 3.34,
+      "channel": "spine",
+      "text": "Follow the alarm outward… through the pale veil.",
+      "sha1": "1d7e3bd87498048e837355109085ea579bdba0d7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate5_end": {
+      "file": "gate5_end.mp3",
+      "durationSec": 4.32,
+      "channel": "spine",
+      "text": "The sanctuary nests inside her temple. Time moves again.",
+      "sha1": "1ac9c8612c886d76a02a6e02a93f00be1bd3e1e2",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "gate5_start": {
+      "file": "gate5_start.mp3",
+      "durationSec": 3.74,
+      "channel": "spine",
+      "text": "Step back out through the lotus… back into the evening air.",
+      "sha1": "06e7548e86b6b17549bc22e067a4682d5ea00567",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_four_lanterns": {
+      "file": "lab_four_lanterns.mp3",
+      "durationSec": 6.58,
+      "channel": "insight",
+      "text": "Same wave arriving, different shelter waiting. Light each lantern and watch how meaning reshapes the tide.",
+      "sha1": "9f65c86f9169775039c95692dce2394f5dc08888",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_gaba_brake": {
+      "file": "lab_gaba_brake.mp3",
+      "durationSec": 7.1,
+      "channel": "insight",
+      "text": "Pile amber sparks onto the gate until the cleft hums loudly… then offer the quiet sage weight that lets it exhale.",
+      "sha1": "9fc07160ab9466694dbce1cba0fbea96fb60494c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_gr_resistance": {
+      "file": "lab_gr_resistance.mp3",
+      "durationSec": 6.82,
+      "channel": "insight",
+      "text": "Try the same cortisol key an hour in, then a year later. Listen for how quiet a worn-out brake becomes.",
+      "sha1": "9f8c282e21eb8fbd870fa75d8b36f0202b0d0a79",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_oxytocin_context": {
+      "file": "lab_oxytocin_context.mp3",
+      "durationSec": 8.14,
+      "channel": "insight",
+      "text": "One molecule, two very different rooms. Beside a friend it softens the storm… beside a stranger it sharpens the watch.",
+      "sha1": "aeb34fb12eeefa5ff7a4eb360cc19dc6fae8b7a6",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_recovery_after_stress": {
+      "file": "lab_recovery_after_stress.mp3",
+      "durationSec": 8.23,
+      "channel": "insight",
+      "text": "When the storm finally stops, healing keeps its own calendar. Watch which branches return first, and which stay guarded longest.",
+      "sha1": "88c6af76213feb9f9c1b0d0e5bd74ac615722795",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_same_key_two_locks": {
+      "file": "lab_same_key_two_locks.mp3",
+      "durationSec": 8.02,
+      "channel": "insight",
+      "text": "Carry one modest key from the adrenal crown straight to the heart. Same molecule… opposite instructions written into the lock.",
+      "sha1": "19626e21717fade9756c089185ff240af330a7c1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_thought_alone": {
+      "file": "lab_thought_alone.mp3",
+      "durationSec": 6.26,
+      "channel": "insight",
+      "text": "No footsteps in the dusk, no shadow ahead. Watch what an imagined lion can still set in motion.",
+      "sha1": "66ce2eb49a564812005dab6edd21af1f1f9efcec",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_two_clocks": {
+      "file": "lab_two_clocks.mp3",
+      "durationSec": 7.87,
+      "channel": "insight",
+      "text": "Launch both alarms at once and bend time forward. Adrenaline arrives like lightning… cortisol gathers like a rising tide.",
+      "sha1": "66f93830c2e8ed43e1a0b2321ef5719009e1a3c1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_vagal_breath": {
+      "file": "lab_vagal_breath.mp3",
+      "durationSec": 6.7,
+      "channel": "insight",
+      "text": "Let each long exhale lean softly on the vagus line. Hear the pacemaker answer a breath with a calmer beat.",
+      "sha1": "908377fb36f9ecd8775a04296500d0492cf961f7",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "lab_zebra_vs_human": {
+      "file": "lab_zebra_vs_human.mp3",
+      "durationSec": 7.18,
+      "channel": "insight",
+      "text": "Watch the same week twice. One body gets to put the alarm down… the other carries it through every quiet hour.",
+      "sha1": "db3e5744c9187c9aabc009664617b749dc2e2e1f",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_almond": {
+      "file": "scale_almond.mp3",
+      "durationSec": 6.05,
+      "channel": "whisper",
+      "text": "The size of a single almond now… small enough for your thumb, old enough to outrun a thought.",
+      "sha1": "5d3740fce693b5a0b0a5b1a1a3a1e067ccef2d86",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_bacterium": {
+      "file": "scale_bacterium.mp3",
+      "durationSec": 7.8,
+      "channel": "whisper",
+      "text": "One micrometre now… far beneath the eye’s reach, yet crowded with traffic, membranes, and quiet choreography.",
+      "sha1": "82c037dd481671b9bd65b64ea8f3a1b5ea668c9a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_brain": {
+      "file": "scale_brain.mp3",
+      "durationSec": 6.79,
+      "channel": "whisper",
+      "text": "You are now the width of a cupped palm. Inside these warm folds, memory and urgency share one sky.",
+      "sha1": "1250aaf7b9265075a80f32ecb2a927dc6ab8d364",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_cleft": {
+      "file": "scale_cleft.mp3",
+      "durationSec": 7.34,
+      "channel": "whisper",
+      "text": "Twenty nanometres… the width of the synaptic gap. To a molecule drifting here, this crack is a canyon.",
+      "sha1": "2ca42187564bf98f6cc2058747b418c7d8dd6b25",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_hair": {
+      "file": "scale_hair.mp3",
+      "durationSec": 6.41,
+      "channel": "whisper",
+      "text": "You are now the width of a human hair. What looked solid from outside opens into flowing lanes.",
+      "sha1": "1079a8c8892b86bbf57221845d85fba62dc899ee",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_molecule": {
+      "file": "scale_molecule.mp3",
+      "durationSec": 7.06,
+      "channel": "whisper",
+      "text": "A single nanometre… where feeling finally turns into pure shape, and every edge decides a lock.",
+      "sha1": "b36b649d5692a378885d9717ddb418c25d564ff6",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_person": {
+      "file": "scale_person.mp3",
+      "durationSec": 6.72,
+      "channel": "whisper",
+      "text": "Human scale… your hands match Maya’s own. Everything inside her waits behind one thin breath.",
+      "sha1": "68ebc4abf2a4b8bbd24734585a9e9834b41bafa1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_rbc": {
+      "file": "scale_rbc.mp3",
+      "durationSec": 6.89,
+      "channel": "whisper",
+      "text": "Seven micrometres across… the size of a red blood cell, tumbling silently like a ruby lantern.",
+      "sha1": "d9a93dcf6a1cec1ac0adb6c457aa9ed548a0ba8b",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_sand": {
+      "file": "scale_sand.mp3",
+      "durationSec": 7.39,
+      "channel": "whisper",
+      "text": "One millimetre across… the width of a grain of sand, where single nerve fibers grow like winter trees.",
+      "sha1": "315a6f3a97d7b51d5ba2c1232ae6f80b3eb7613e",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "scale_vesicle": {
+      "file": "scale_vesicle.mp3",
+      "durationSec": 7.25,
+      "channel": "whisper",
+      "text": "Forty nanometres wide… floating beside a fragile bubble packed with thousands of waiting chemical sparks.",
+      "sha1": "768df4a6c041624db0ddc2d28f0884b857b4c063",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t34_end": {
+      "file": "t34_end.mp3",
+      "durationSec": 1.87,
+      "channel": "spine",
+      "text": "Her heart opens ahead.",
+      "sha1": "24321f63c4ab4c781055e7ea84b10231063e2932",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t34_mid": {
+      "file": "t34_mid.mp3",
+      "durationSec": 2.06,
+      "channel": "spine",
+      "text": "The walls widen around you.",
+      "sha1": "50813ae4fc3f44fd6afb00b39e21c7da451760ac",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t34_start": {
+      "file": "t34_start.mp3",
+      "durationSec": 4.15,
+      "channel": "spine",
+      "text": "Follow the current upward, out of the canyon, toward her chest.",
+      "sha1": "a1df5fc2c3aa6b3d60999b89c22557ef03e74fbf",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t45_end": {
+      "file": "t45_end.mp3",
+      "durationSec": 1.87,
+      "channel": "spine",
+      "text": "One hour later.",
+      "sha1": "f2b932853c3507a311a261b9269d0fcbaf102c92",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t45_mid": {
+      "file": "t45_mid.mp3",
+      "durationSec": 3.22,
+      "channel": "spine",
+      "text": "Borrow an hour… suppose she never turns.",
+      "sha1": "d093cc0447643232447736d0ae4d4e6ebd4035ca",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t45_start": {
+      "file": "t45_start.mp3",
+      "durationSec": 3.17,
+      "channel": "spine",
+      "text": "Ride the sage thread upward, from chest to mind.",
+      "sha1": "04bddbaf52c6254497e6572e7083d9b0dbf79f13",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t56_end": {
+      "file": "t56_end.mp3",
+      "durationSec": 3.38,
+      "channel": "spine",
+      "text": "Eight tenths of a second. Right where we left her.",
+      "sha1": "70b6f85ae5360a437fbaf59060231149790966f1",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "t56_start": {
+      "file": "t56_start.mp3",
+      "durationSec": 5.06,
+      "channel": "spine",
+      "text": "Enough borrowed years. The wheel spools back… giving every hour away.",
+      "sha1": "75132d752cdaa87e55a08351bc16c2d4afb3acee",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "tut_complete": {
+      "file": "tut_complete.mp3",
+      "durationSec": 7.42,
+      "channel": "spine",
+      "text": "You are ready for the dusk street ahead. Maya waits in the quiet hush of a split second. Go whenever you feel ready.",
+      "sha1": "fad15fa1f791375fbb987d8c8b7bc4443e7d0a8c",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "tut_part_veil": {
+      "file": "tut_part_veil.mp3",
+      "durationSec": 8.42,
+      "channel": "spine",
+      "text": "Bring both palms to the honey ring and gently part them… or hold it, or press G. Feel how the world opens when you do.",
+      "sha1": "8543510958ce45e12a93bfc33624d9b05cb0a894",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "tut_pinch_dock": {
+      "file": "tut_pinch_dock.mp3",
+      "durationSec": 8.5,
+      "channel": "spine",
+      "text": "Pinch the warm golden key, or click to lift it. Rest it inside the lotus petals beside it. Inspect it as long as you like.",
+      "sha1": "96f3f3c4d36b59f343627748076d636c31e20b9f",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "tut_turn_360": {
+      "file": "tut_turn_360.mp3",
+      "durationSec": 9.38,
+      "channel": "spine",
+      "text": "Now turn softly in place… no need to step past the ring. Another firefly glows behind your right shoulder. Brush it whenever you feel ready.",
+      "sha1": "2397491a6d78ed48f16bfff44c5922b53148b3c8",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "tut_welcome": {
+      "file": "tut_welcome.mp3",
+      "durationSec": 7.85,
+      "channel": "spine",
+      "text": "Welcome inside this warm circle. Everything waits within easy reach. Gently brush the golden firefly before you.",
+      "sha1": "76c468e235fd30053bfb6ee4e309b37fad4dfe2a",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    },
+    "tut_wrist_peek": {
+      "file": "tut_wrist_peek.mp3",
+      "durationSec": 9.46,
+      "channel": "whisper",
+      "text": "Peek at your left palm, or press Space, to pause time. Choose Contemplative, Guided, or Pure Wonder pace, and linger forever.",
+      "sha1": "2937610462dec460a5f0895c3608bc6ae8b87b84",
+      "voice": "en-US-AndrewNeural",
+      "status": "ok"
+    }
+  }
+}
